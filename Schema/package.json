@@ -2,7 +2,9 @@
   "name": "czml-writer",
   "version": "0.0.1",
   "description": "CZML JSON Schema",
-  "dependencies": {},
+  "dependencies": {
+    "json-schema-to-typescript": "^15.0.4"
+  },
   "devDependencies": {
     "ajv": "^6.10.0"
   },
