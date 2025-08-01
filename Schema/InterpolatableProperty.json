@@ -12,7 +12,8 @@
         "interpolationAlgorithm": {
             "description": "The interpolation algorithm to use when interpolating. Valid values are \"LINEAR\", \"LAGRANGE\", and \"HERMITE\".",
             "type": "string",
-            "default": "LINEAR"
+            "default": "LINEAR",
+            "enum": ["LINEAR", "LAGRANGE", "HERMITE"]
         },
         "interpolationDegree": {
             "description": "The degree of interpolation to use when interpolating.",
@@ -22,7 +23,8 @@
         "forwardExtrapolationType": {
             "description": "The type of extrapolation to perform when a value is requested at a time after any available samples. Valid values are \"NONE\", \"HOLD\", and \"EXTRAPOLATE\".",
             "type": "string",
-            "default": "NONE"
+            "default": "NONE",
+            "enum": ["NONE", "HOLD", "EXTRAPOLATE"]
         },
         "forwardExtrapolationDuration": {
             "description": "The amount of time to extrapolate forward before the property becomes undefined. A value of 0 will extrapolate forever.",
@@ -32,7 +34,8 @@
         "backwardExtrapolationType": {
             "description": "The type of extrapolation to perform when a value is requested at a time before any available samples. Valid values are \"NONE\", \"HOLD\", and \"EXTRAPOLATE\".",
             "type": "string",
-            "default": "NONE"
+            "default": "NONE",
+            "enum": ["NONE", "HOLD", "EXTRAPOLATE"]
         },
         "backwardExtrapolationDuration": {
             "description": "The amount of time to extrapolate backward before the property becomes undefined. A value of 0 will extrapolate forever.",

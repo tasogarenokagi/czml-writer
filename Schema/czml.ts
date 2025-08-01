@@ -9264,7 +9264,7 @@ export interface InterpolatableProperty {
   /**
    * The interpolation algorithm to use when interpolating. Valid values are "LINEAR", "LAGRANGE", and "HERMITE".
    */
-  interpolationAlgorithm?: string;
+  interpolationAlgorithm?: "LINEAR" | "LAGRANGE" | "HERMITE";
   /**
    * The degree of interpolation to use when interpolating.
    */
@@ -9272,7 +9272,7 @@ export interface InterpolatableProperty {
   /**
    * The type of extrapolation to perform when a value is requested at a time after any available samples. Valid values are "NONE", "HOLD", and "EXTRAPOLATE".
    */
-  forwardExtrapolationType?: string;
+  forwardExtrapolationType?: "NONE" | "HOLD" | "EXTRAPOLATE";
   /**
    * The amount of time to extrapolate forward before the property becomes undefined. A value of 0 will extrapolate forever.
    */
@@ -9280,7 +9280,7 @@ export interface InterpolatableProperty {
   /**
    * The type of extrapolation to perform when a value is requested at a time before any available samples. Valid values are "NONE", "HOLD", and "EXTRAPOLATE".
    */
-  backwardExtrapolationType?: string;
+  backwardExtrapolationType?: "NONE" | "HOLD" | "EXTRAPOLATE";
   /**
    * The amount of time to extrapolate backward before the property becomes undefined. A value of 0 will extrapolate forever.
    */
